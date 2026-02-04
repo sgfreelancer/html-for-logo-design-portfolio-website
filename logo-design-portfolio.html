@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Logo Design Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #f8f8f8;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #111;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .about {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .portfolio {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .logo-card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+
+    .logo-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .logo-card img {
+      max-width: 100%;
+      height: auto;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 30px 20px;
+      margin-top: 60px;
+    }
+
+    footer a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Your Name</h1>
+    <p>Professional Logo Designer</p>
+  </header>
+
+  <section class="about">
+    <h2>About Me</h2>
+    <p>
+      I specialize in creating unique, memorable logos that help brands stand out.
+      With a focus on simplicity and impact, I turn ideas into strong visual identities.
+    </p>
+  </section>
+
+  <section>
+    <h2 style="text-align:center; margin-bottom:30px;">Logo Portfolio</h2>
+
+    <div class="portfolio">
+      <div class="logo-card">
+        <img src="logo1.png" alt="Logo Design 1">
+        <h3>Brand Alpha</h3>
+      </div>
+
+      <div class="logo-card">
+        <img src="logo2.png" alt="Logo Design 2">
+        <h3>Creative Studio</h3>
+      </div>
+
+      <div class="logo-card">
+        <img src="logo3.png" alt="Logo Design 3">
+        <h3>Startup X</h3>
+      </div>
+
+      <div class="logo-card">
+        <img src="logo4.png" alt="Logo Design 4">
+        <h3>Luxury Brand</h3>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Your Name · <a href="mailto:youremail@example.com">Contact Me</a></p>
+  </footer>
+
+</body>
+</html>
